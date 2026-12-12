@@ -2,6 +2,10 @@
 
 # Laravel Rust Passkeys
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-passkeys?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-passkeys/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-passkeys/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-passkeys/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-passkeys?style=flat-square)](LICENSE.md)
+
 Passkeys (WebAuthn credentials) for a [Laravel for Rust](https://laravel.com/rust/docs) app: users register passkeys and sign in with them, passwordless or as a second factor. A `passkeys` table, the registration and login ceremonies with their challenge kept in the session, and sign-count tracking.
 
 A Rust take on [spatie/laravel-passkeys](https://github.com/spatie/laravel-passkeys), the base of [filament-multifactor-passkeys](https://github.com/jeffersongoncalves/filament-multifactor-passkeys). The ceremonies are verified by [webauthn-rs](https://docs.rs/webauthn-rs). Same design as [laravel-go-passkeys](https://github.com/jeffersongoncalves/laravel-go-passkeys).
