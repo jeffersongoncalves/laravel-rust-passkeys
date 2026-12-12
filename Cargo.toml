@@ -1,0 +1,26 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-passkeys"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Passkeys (WebAuthn) for Laravel for Rust: register and sign in passwordless or as a second factor, challenges in the session, sign-count tracking"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-passkeys"
+keywords = ["laravel", "passkeys", "webauthn", "mfa"]
+
+[lib]
+name = "laravel_rust_passkeys"
+
+[dependencies]
+base64 = "0.22"
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde = "1"
+serde_json = "1"
+uuid = { version = "1", features = ["v5"] }
+webauthn-rs-proto = "0.6"
+webauthn-rs ={ version = "0.6", features = ["conditional-ui", "danger-allow-state-serialisation"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+webauthn-authenticator-rs = { version = "0.6", features = ["softpasskey"] }
