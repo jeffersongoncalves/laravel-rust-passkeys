@@ -12,7 +12,7 @@ keywords = ["laravel", "passkeys", "webauthn", "mfa"]
 name = "laravel_rust_passkeys"
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
 serde = "1"
 serde_json = "1"
