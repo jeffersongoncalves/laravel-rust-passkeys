@@ -13,7 +13,7 @@ name = "laravel_rust_passkeys"
 
 [dependencies]
 base64 = "0.23"
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database"] }
 serde = "1"
 serde_json = "1"
 uuid = { version = "1", features = ["v5"] }
@@ -21,6 +21,6 @@ webauthn-rs-proto = "0.6"
 webauthn-rs ={ version = "0.6", features = ["conditional-ui", "danger-allow-state-serialisation"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 webauthn-authenticator-rs = { version = "0.6", features = ["softpasskey"] }
